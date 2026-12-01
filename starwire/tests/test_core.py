@@ -1,4 +1,4 @@
-import json, socket, tempfile, unittest
+import json, socket, ssl, tempfile, unittest
 from unittest.mock import patch
 from pathlib import Path
 from starwire.core import (Candidate, CandidateStore, CRAWLER_CAPABILITIES,
@@ -50,6 +50,8 @@ class StarwireTests(unittest.TestCase):
   class FakeSocket:
    def close(self): pass
   class FakeContext:
+   verify_mode = ssl.CERT_REQUIRED
+   check_hostname = True
    def __init__(self): self.server_hostname = None
    def wrap_socket(self, raw, server_hostname):
     self.server_hostname = server_hostname
