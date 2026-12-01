@@ -1,6 +1,6 @@
 """Safe, provider-neutral STARWIRE ingestion and SYPHON extraction primitives."""
 from __future__ import annotations
-import csv, hashlib, ipaddress, json, socket, sqlite3, time, urllib.parse, urllib.request, urllib.error
+import csv, hashlib, http.client, ipaddress, json, math, socket, sqlite3, ssl, time, urllib.parse
 from dataclasses import dataclass, asdict
 from datetime import datetime, timezone
 from html.parser import HTMLParser
@@ -148,53 +148,152 @@ def extract_semantic_terms(text: str) -> list[str]:
         if word not in stop: counts[word]=counts.get(word,0)+1
     return [w for w,_ in sorted(counts.items(),key=lambda x:(-x[1],x[0]))[:30]]
 
-def _host_is_safe(host: str) -> bool:
-    if host.lower() in ("localhost",): return False
+def _resolve_public_addresses(host: str) -> tuple[str, ...]:
+    """Resolve once and reject the hostname if any answer is not globally routable."""
     try:
-        ip=ipaddress.ip_address(host)
-        return ip.is_global
+        literal = ipaddress.ip_address(host)
+        addresses = (str(literal),)
     except ValueError:
-        try: addresses={item[4][0] for item in socket.getaddrinfo(host,None)}
-        except OSError: return False
-        return bool(addresses) and all(ipaddress.ip_address(a.split("%")[0]).is_global for a in addresses)
+        try:
+            records = socket.getaddrinfo(host, 443, type=socket.SOCK_STREAM)
+        except OSError as exc:
+            raise ValueError("host could not be resolved") from exc
+        addresses = tuple(sorted({
+            record[4][0].split("%", 1)[0]
+            for record in records
+            if record and len(record) > 4 and record[4]
+        }))
+
+    if not addresses:
+        raise ValueError("host has no usable address records")
+    for address in addresses:
+        try:
+            parsed = ipaddress.ip_address(address)
+        except ValueError as exc:
+            raise ValueError("host resolved to an invalid address") from exc
+        if not parsed.is_global:
+            raise ValueError("host resolves to a non-public address")
+    return addresses
+
+
+def _validated_crawl_target(url: str, allowed_hosts: set[str]) -> tuple[str, tuple[str, ...]]:
+    if not isinstance(url, str) or not url:
+        raise ValueError("crawler URL must be a non-empty string")
+    try:
+        parsed = urllib.parse.urlsplit(url)
+        port = parsed.port
+    except ValueError as exc:
+        raise ValueError("crawler URL is malformed") from exc
+
+    if parsed.scheme.lower() != "https" or not parsed.hostname or parsed.username or parsed.password or port not in (None, 443):
+        raise ValueError("crawler accepts HTTPS URLs on standard port only")
+
+    host = parsed.hostname.rstrip(".").lower()
+    try:
+        host = host.encode("idna").decode("ascii")
+    except UnicodeError as exc:
+        raise ValueError("crawler hostname is invalid") from exc
+
+    normalised_allowlist = {
+        item.strip().rstrip(".").encode("idna").decode("ascii").lower()
+        for item in allowed_hosts
+        if isinstance(item, str) and item.strip()
+    }
+    if host not in normalised_allowlist:
+        raise ValueError("host is not explicitly allowlisted")
+
+    addresses = _resolve_public_addresses(host)
+    netloc = f"[{host}]" if ":" in host else host
+    safe_url = urllib.parse.urlunsplit(("https", netloc, parsed.path or "/", parsed.query, ""))
+    return safe_url, addresses
+
 
 def validate_crawl_url(url: str, allowed_hosts: set[str]) -> str:
-    p=urllib.parse.urlsplit(url)
-    if p.scheme!="https" or not p.hostname or p.username or p.password or p.port not in (None,443):
-        raise ValueError("crawler accepts HTTPS URLs on standard port only")
-    host=p.hostname.lower()
-    if host not in {h.lower() for h in allowed_hosts}: raise ValueError("host is not explicitly allowlisted")
-    if not _host_is_safe(host): raise ValueError("host resolves to a non-public or invalid address")
-    return urllib.parse.urlunsplit(("https",host,p.path or "/",p.query,""))
+    """Validate an allowlisted HTTPS target and reject private/mixed DNS answers."""
+    return _validated_crawl_target(url, allowed_hosts)[0]
 
-class _NoRedirect(urllib.request.HTTPRedirectHandler):
-    def redirect_request(self, req, fp, code, msg, headers, newurl): return None
+
+class _PinnedHTTPSConnection(http.client.HTTPSConnection):
+    """HTTPS connection pinned to a previously validated IP while retaining TLS SNI."""
+
+    def __init__(self, host: str, address: str, timeout: float, context=None):
+        super().__init__(host=host, port=443, timeout=timeout, context=context or ssl.create_default_context())
+        self._pinned_address = address
+
+    def connect(self):
+        raw_socket = socket.create_connection(
+            (self._pinned_address, self.port),
+            self.timeout,
+            self.source_address,
+        )
+        try:
+            self.sock = self._context.wrap_socket(raw_socket, server_hostname=self.host)
+        except Exception:
+            raw_socket.close()
+            raise
+
 
 class SafeCrawler:
-    """Small bounded fetcher. Run only in an egress-restricted worker in production."""
-    def __init__(self, allowed_hosts: set[str], max_bytes: int=512_000, timeout: float=8.0, delay: float=2.0):
-        if not allowed_hosts: raise ValueError("at least one explicit host allowlist entry is required")
-        self.allowed_hosts=allowed_hosts; self.max_bytes=min(max_bytes,2_000_000); self.timeout=min(timeout,15.0)
-        self.delay=max(delay,1.0); self._last={}
-        self.opener=urllib.request.build_opener(_NoRedirect)
-    def fetch(self,url: str) -> tuple[str,str]:
-        safe=validate_crawl_url(url,self.allowed_hosts)
-        host=urllib.parse.urlsplit(safe).hostname
-        wait=self.delay-(time.monotonic()-self._last.get(host,0))
-        if wait>0: time.sleep(wait)
-        req=urllib.request.Request(safe,headers={"User-Agent":"STARWIRE-ResearchBot/0.1 (+contact required)","Accept":"text/html,application/json,text/plain"})
-        self._last[host]=time.monotonic()
-        try:
-            with self.opener.open(req,timeout=self.timeout) as response:
-                if response.status!=200: raise ValueError("only HTTP 200 responses are accepted")
-                ctype=response.headers.get_content_type()
-                if ctype not in ("text/html","text/plain","application/json","application/xml","text/xml"):
+    """Bounded HTTPS fetcher with allowlisting and DNS-pinned connections.
+
+    Production use still requires network-level egress restrictions.
+    """
+
+    def __init__(self, allowed_hosts: set[str], max_bytes: int = 512_000, timeout: float = 8.0, delay: float = 2.0):
+        if not allowed_hosts:
+            raise ValueError("at least one explicit host allowlist entry is required")
+        if isinstance(max_bytes, bool) or not isinstance(max_bytes, int) or max_bytes < 1:
+            raise ValueError("max_bytes must be a positive integer")
+        if isinstance(timeout, bool) or not isinstance(timeout, (int, float)) or not math.isfinite(timeout) or timeout <= 0:
+            raise ValueError("timeout must be a finite positive number")
+        if isinstance(delay, bool) or not isinstance(delay, (int, float)) or not math.isfinite(delay) or delay < 0:
+            raise ValueError("delay must be a finite non-negative number")
+        self.allowed_hosts = set(allowed_hosts)
+        self.max_bytes = min(max_bytes, 2_000_000)
+        self.timeout = min(float(timeout), 15.0)
+        self.delay = max(float(delay), 1.0)
+        self._last = {}
+
+    def fetch(self, url: str) -> tuple[str, str]:
+        safe, addresses = _validated_crawl_target(url, self.allowed_hosts)
+        parsed = urllib.parse.urlsplit(safe)
+        host = parsed.hostname
+        wait = self.delay - (time.monotonic() - self._last.get(host, 0))
+        if wait > 0:
+            time.sleep(wait)
+
+        target = urllib.parse.urlunsplit(("", "", parsed.path or "/", parsed.query, ""))
+        headers = {
+            "User-Agent": "STARWIRE-ResearchBot/0.1 (+contact required)",
+            "Accept": "text/html,application/json,text/plain",
+            "Connection": "close",
+        }
+        self._last[host] = time.monotonic()
+        raw = None
+        last_error = None
+
+        for address in addresses:
+            connection = _PinnedHTTPSConnection(host, address, timeout=self.timeout)
+            try:
+                connection.request("GET", target, headers=headers)
+                response = connection.getresponse()
+                if response.status != 200:
+                    raise ValueError(f"only HTTP 200 responses are accepted; received {response.status}")
+                content_type = response.headers.get_content_type()
+                if content_type not in ("text/html", "text/plain", "application/json", "application/xml", "text/xml"):
                     raise ValueError("unsupported response content type")
-                raw=response.read(self.max_bytes+1)
-        except urllib.error.HTTPError as exc:
-            raise ValueError(f"HTTP response rejected: {exc.code}") from exc
-        if len(raw)>self.max_bytes: raise ValueError("response exceeds configured byte limit")
-        return safe,raw.decode("utf-8",errors="replace")
+                raw = response.read(self.max_bytes + 1)
+                break
+            except (OSError, ssl.SSLError, http.client.HTTPException) as exc:
+                last_error = exc
+            finally:
+                connection.close()
+
+        if raw is None:
+            raise ValueError("unable to connect to any validated public address") from last_error
+        if len(raw) > self.max_bytes:
+            raise ValueError("response exceeds configured byte limit")
+        return safe, raw.decode("utf-8", errors="replace")
 
 def classify_format(name: str, content_type: str="") -> str:
     ext=Path(name).suffix.lower()
