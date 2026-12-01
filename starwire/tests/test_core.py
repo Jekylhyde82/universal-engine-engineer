@@ -1,8 +1,10 @@
-import json, tempfile, unittest
+import json, socket, tempfile, unittest
+from unittest.mock import patch
 from pathlib import Path
 from starwire.core import (Candidate, CandidateStore, CRAWLER_CAPABILITIES,
  IMPORTER_CAPABILITIES, SYPHON_CAPABILITIES, import_json, import_csv, import_xml,
- extract_html, extract_semantic_terms, validate_crawl_url, classify_format)
+ extract_html, extract_semantic_terms, validate_crawl_url, classify_format,
+ _PinnedHTTPSConnection, SafeCrawler)
 
 class StarwireTests(unittest.TestCase):
  def test_ninefold_registries(self):
@@ -34,4 +36,35 @@ class StarwireTests(unittest.TestCase):
    self.assertTrue(s.add(c)); self.assertFalse(s.add(c)); self.assertEqual(sum(s.report().values()),1); s.close()
  def test_format_classification(self):
   self.assertEqual(classify_format("feed.json"),"json")
+
+ def test_rejects_mixed_public_and_private_dns_answers(self):
+  answers = [
+   (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("93.184.216.34", 443)),
+   (socket.AF_INET, socket.SOCK_STREAM, 6, "", ("10.0.0.8", 443)),
+  ]
+  with patch("starwire.core.socket.getaddrinfo", return_value=answers):
+   with self.assertRaises(ValueError):
+    validate_crawl_url("https://example.org", {"example.org"})
+
+ def test_pinned_https_connection_uses_ip_and_preserves_tls_hostname(self):
+  class FakeSocket:
+   def close(self): pass
+  class FakeContext:
+   def __init__(self): self.server_hostname = None
+   def wrap_socket(self, raw, server_hostname):
+    self.server_hostname = server_hostname
+    return raw
+  raw = FakeSocket()
+  context = FakeContext()
+  with patch("starwire.core.socket.create_connection", return_value=raw) as create:
+   connection = _PinnedHTTPSConnection("example.org", "93.184.216.34", 4.0, context=context)
+   connection.connect()
+   create.assert_called_once_with(("93.184.216.34", 443), 4.0, None)
+   self.assertEqual(context.server_hostname, "example.org")
+   connection.close()
+
+ def test_crawler_rejects_non_positive_byte_limit(self):
+  with self.assertRaises(ValueError):
+   SafeCrawler({"example.org"}, max_bytes=0)
+
 if __name__=="__main__": unittest.main()
