@@ -257,3 +257,26 @@ test("evidence tampering is detected when an instance restarts", async () => {
   );
   await rm(root, { recursive: true, force: true });
 });
+
+
+test("oversized persisted evidence streams are rejected before replay", async () => {
+  const root = await mkdtemp(join(tmpdir(), "ninefold-evidence-size-"));
+  const path = join(root, "oversized.jsonl");
+  await writeFile(path, Buffer.alloc(16 * 1024 * 1024 + 1, 0x78));
+  try {
+    await assert.rejects(
+      import("../src/evidence.mjs").then(({ openEvidenceStream }) =>
+        openEvidenceStream({
+          filePath: path,
+          instanceId: "UMIC-01",
+          functionVersion: "0.1.0-poc",
+          policyVersion: "POLICY-TEST-1",
+        }),
+      ),
+      /exceeds maximum file size/,
+    );
+  } finally {
+    await rm(root, { recursive: true, force: true });
+  }
+});
+
