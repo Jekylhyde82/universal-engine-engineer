@@ -30,15 +30,30 @@ export async function openEvidenceStream({ filePath, instanceId, functionVersion
   const handle = await open(filePath, "a+", 0o600);
   await chmod(filePath, 0o600);
 
-  const existing = await readFile(filePath, "utf8");
-  let fileBytes = (await handle.stat()).size;
-  const events = existing.trim() ? existing.trimEnd().split("\n").map((line) => JSON.parse(line)) : [];
-  const verified = verifyEvidenceEvents(events, instanceId);
-  for (const event of events) {
-    if (event.functionVersion !== functionVersion || event.policyVersion !== policyVersion) {
-      await handle.close();
-      throw new Error("Evidence stream version mismatch.");
+  let fileBytes;
+  let events;
+  let verified;
+  try {
+    fileBytes = (await handle.stat()).size;
+    if (fileBytes > MAX_EVIDENCE_BYTES) {
+      throw new Error("Evidence stream exceeds maximum file size.");
     }
+    const existing = await readFile(filePath, "utf8");
+    events = existing.trim()
+      ? existing.trimEnd().split("\n").map((line) => JSON.parse(line))
+      : [];
+    if (events.length > MAX_EVIDENCE_EVENTS) {
+      throw new Error("Evidence stream exceeds maximum event count.");
+    }
+    verified = verifyEvidenceEvents(events, instanceId);
+    for (const event of events) {
+      if (event.functionVersion !== functionVersion || event.policyVersion !== policyVersion) {
+        throw new Error("Evidence stream version mismatch.");
+      }
+    }
+  } catch (error) {
+    await handle.close().catch(() => {});
+    throw error;
   }
 
   let previousHash = verified.headHash;
