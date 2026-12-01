@@ -51,3 +51,14 @@ See [Master Charter](docs/MASTER_CHARTER.md), [Consolidation Register](docs/CONS
 ## Engineering motto
 
 *May your RAM never run out, your dependencies never conflict, and your builds always pass!*
+
+## Intrinsic AFI OM + EVO PRIME
+
+AFI OM and EVO PRIME are intrinsic throughout Engineer from inception, not detached plugins or optional supervisory layers. Their responsibilities remain distinct and mutually reinforcing:
+
+- **AFI OM** acquires, analyses, reconciles, fuses and distributes intelligence, knowledge, capability evidence and provenance.
+- **EVO PRIME** identifies gaps, designs and engineers improvements, benchmarks alternatives, tests changes, and drives governed evolution.
+
+Their feedback loop spans discovery, research, acquisition, memory, engineering, interfaces, governance, verification, monitoring and lifecycle management. See [the intrinsic integration contract](docs/AFI-OM-EVO-PRIME-INTRINSIC-INTEGRATION.md).
+
+The governed personal FOSS workspace is documented under [foss/](foss/README.md). Its initial sources remain identified candidates until complete source capture, licence/security review and acceptance testing are evidenced.
