@@ -27,6 +27,33 @@ class ContractTests(unittest.TestCase):
         with self.assertRaises(ContractViolation): make_request(payload={"bad": object()})
     def test_rejects_non_object_payload(self):
         with self.assertRaises(ContractViolation): make_request(payload=["not", "an", "object"])
+
+    def test_rejects_excessive_json_nesting(self):
+        payload = {}
+        cursor = payload
+        for _ in range(70):
+            nested = {}
+            cursor["next"] = nested
+            cursor = nested
+        with self.assertRaisesRegex(ContractViolation, "nesting depth"):
+            make_request(payload=payload)
+
+    def test_rejects_cyclic_json_payload(self):
+        payload = {}
+        payload["self"] = payload
+        with self.assertRaisesRegex(ContractViolation, "nesting depth"):
+            make_request(payload=payload)
+
+    def test_result_output_uses_the_same_json_depth_limit(self):
+        output = {}
+        cursor = output
+        for _ in range(70):
+            nested = {}
+            cursor["next"] = nested
+            cursor = nested
+        with self.assertRaisesRegex(ContractViolation, "nesting depth"):
+            ProviderResult(str(uuid4()), ResultStatus.SUCCEEDED, output=output)
+
     def test_rejects_non_finite_json(self):
         with self.assertRaises(ContractViolation): make_request(payload={"bad": float("nan")})
     def test_rejects_non_string_json_keys(self):
