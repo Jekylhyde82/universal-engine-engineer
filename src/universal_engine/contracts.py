@@ -9,6 +9,8 @@ from typing import Any, Mapping
 from uuid import UUID
 
 MAX_PAYLOAD_BYTES = 256 * 1024
+MAX_JSON_DEPTH = 64
+MAX_JSON_NODES = 50_000
 
 class ContractViolation(ValueError):
     """Raised when a request or result violates the runtime contract."""
@@ -19,7 +21,22 @@ class ResultStatus(StrEnum):
     DENIED = "denied"
     TIMED_OUT = "timed_out"
 
-def _validate_json_value(value: Any, path: str = "payload") -> None:
+def _validate_json_value(
+    value: Any,
+    path: str = "payload",
+    *,
+    _depth: int = 0,
+    _budget: list[int] | None = None,
+) -> None:
+    """Validate JSON shape with depth/node budgets before serialisation."""
+    if _budget is None:
+        _budget = [0]
+    _budget[0] += 1
+    if _budget[0] > MAX_JSON_NODES:
+        raise ContractViolation(f"{path} exceeds the maximum JSON node count")
+    if _depth > MAX_JSON_DEPTH:
+        raise ContractViolation(f"{path} exceeds the maximum JSON nesting depth")
+
     if value is None or isinstance(value, (str, bool, int)):
         return
     if isinstance(value, float):
@@ -30,11 +47,11 @@ def _validate_json_value(value: Any, path: str = "payload") -> None:
         for key, nested in value.items():
             if not isinstance(key, str):
                 raise ContractViolation(f"{path} object keys must be strings")
-            _validate_json_value(nested, f"{path}.{key}")
+            _validate_json_value(nested, f"{path}.{key}", _depth=_depth + 1, _budget=_budget)
         return
     if isinstance(value, list):
         for index, nested in enumerate(value):
-            _validate_json_value(nested, f"{path}[{index}]")
+            _validate_json_value(nested, f"{path}[{index}]", _depth=_depth + 1, _budget=_budget)
         return
     raise ContractViolation(f"{path} contains a non-JSON value: {type(value).__name__}")
 
