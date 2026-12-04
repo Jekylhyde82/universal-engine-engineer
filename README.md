@@ -19,6 +19,7 @@ No source repository is to be deleted, archived, overwritten, or silently flatte
 ## Architecture principles
 
 - **Nine UMICs:** the mandatory ninefold Unified Master Intelligence Core foundation.
+- **Universal Signature Reconstruction:** [a permanent, intrinsic intake and release invariant](architecture/decisions/ADR-UNIVERSAL-SIGNATURE-INTRINSIC.md).
 - **Intrinsic integration:** applicable capabilities, governance, safety, evidence, and lifecycle controls are built into the relevant components rather than treated as optional add-ons.
 - **GENESIS:** required throughout applicable architecture elements and lifecycle records.
 - **Distinct identities:** fusion and coordination do not erase constituent responsibilities or boundaries.
