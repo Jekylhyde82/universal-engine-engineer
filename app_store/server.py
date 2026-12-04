@@ -7,6 +7,9 @@ from pathlib import Path
 from threading import Lock
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
+from urllib.parse import urlsplit
+
+from .source_feeds import merge_references, read_reference_feed
 
 ROOT = Path(__file__).resolve().parent
 WEB = ROOT / "web"
@@ -45,14 +48,27 @@ class Handler(BaseHTTPRequestHandler):
         if not isinstance(data, dict):
             raise ValueError("Expected a JSON object.")
         return data
+    def route(self):
+        path = urlsplit(self.path).path
+        return path.removeprefix("/store") or "/" if path == "/store" or path.startswith("/store/") else path
     def do_GET(self):
-        if self.path == "/api/health":
+        route = self.route()
+        if route == "/api/health":
             return self.send_json(200, {"ok":True,"service":"Universal App Store","chat_configured":bool(os.getenv("UNIVERSAL_ENGINE_CHAT_URL"))})
-        if self.path == "/api/catalog":
+        if route == "/api/catalog":
             rows = read_catalog()
-            return self.send_json(200, {"assets":rows,"count":len(rows)})
-        if self.path in ("/","/index.html") or self.path.startswith("/assets/"):
-            rel = "index.html" if self.path in ("/","/index.html") else self.path.lstrip("/")
+            snapshots, warnings = [], []
+            for provider in ("starwire", "github"):
+                path = os.getenv(f"UE_STORE_{provider.upper()}_SNAPSHOT", "").strip()
+                if path:
+                    try:
+                        snapshots.append(read_reference_feed(Path(path), provider))
+                    except (OSError, ValueError, TypeError):
+                        warnings.append(f"{provider} snapshot unavailable or invalid")
+            rows = merge_references(rows, snapshots)
+            return self.send_json(200, {"assets":rows,"count":len(rows),"feed_warnings":warnings})
+        if route in ("/","/index.html") or route.startswith("/assets/"):
+            rel = "index.html" if route in ("/","/index.html") else route.lstrip("/")
             target = (WEB / rel).resolve()
             if WEB.resolve() not in target.parents and target != WEB.resolve():
                 return self.send_json(403,{"error":"Forbidden"})
@@ -63,8 +79,9 @@ class Handler(BaseHTTPRequestHandler):
     def do_POST(self):
         try:
             data=self.body()
-            if self.path == "/api/intake": return self.intake(data)
-            if self.path == "/api/chat": return self.chat(data)
+            route = self.route()
+            if route == "/api/intake": return self.intake(data)
+            if route == "/api/chat": return self.chat(data)
             return self.send_json(404,{"error":"Not found"})
         except (ValueError, json.JSONDecodeError) as exc:
             return self.send_json(400,{"error":str(exc)})
