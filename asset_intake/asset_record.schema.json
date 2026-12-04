@@ -1,0 +1,61 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Universal Engine Native Asset Record",
+  "type": "object",
+  "required": ["asset_id", "name", "kind", "source", "lifecycle_state", "capabilities", "universalized"],
+  "properties": {
+    "asset_id": {"type": "string", "pattern": "^UEA-[A-Z0-9-]+$"},
+    "name": {"type": "string", "minLength": 1},
+    "kind": {"enum": ["application", "model", "agent", "tool", "api", "framework", "dataset", "workflow", "document", "service", "credit", "hardware", "other"]},
+    "source": {
+      "type": "object",
+      "required": ["uri", "retrieved_at", "free_use_status"],
+      "properties": {
+        "uri": {"type": "string"},
+        "retrieved_at": {"type": "string", "format": "date-time"},
+        "publisher": {"type": "string"},
+        "version": {"type": "string"},
+        "integrity_hash": {"type": "string"},
+        "licence": {"type": "string"},
+        "free_use_status": {"enum": ["verified_free", "free_tier", "restricted", "unknown"]},
+        "attribution_required": {"type": "boolean"},
+        "transformation_permitted": {"type": "boolean"}
+      },
+      "additionalProperties": true
+    },
+    "capabilities": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "universalized": {"type": "boolean"},
+    "transformation": {
+      "type": "object",
+      "properties": {
+        "method": {"enum": ["independent_rebuild", "native_adaptation", "native_wrapper", "reference_only", "not_available"]},
+        "source_to_native_mapping": {"type": "array", "items": {"type": "string"}},
+        "evidence": {"type": "array", "items": {"type": "string"}}
+      },
+      "additionalProperties": true
+    },
+    "native_capabilities": {"type": "array", "items": {"type": "string"}, "uniqueItems": true},
+    "native_interfaces": {"type": "array", "items": {"type": "string"}},
+    "native_dependencies": {"type": "array", "items": {"type": "string"}},
+    "designated_location": {"type": "string"},
+    "candidate_placements": {
+      "type": "array",
+      "items": {
+        "type": "object",
+        "required": ["target_id", "score"],
+        "properties": {
+          "target_id": {"type": "string"},
+          "score": {"type": "number", "minimum": 0, "maximum": 100},
+          "rationale": {"type": "string"},
+          "blockers": {"type": "array", "items": {"type": "string"}}
+        }
+      }
+    },
+    "lifecycle_state": {
+      "enum": ["DISCOVERED", "SOURCE_ELIGIBILITY_CONFIRMED", "CAPABILITY_EXTRACTED", "UNIVERSALIZED", "NATIVE_VALIDATED", "PLACED", "AVAILABLE_IN_APP_STORE", "REFERENCE_ONLY", "CONVERSION_UNAVAILABLE", "DUPLICATE", "DEFERRED", "REJECTED", "RETIRED"]
+    },
+    "evidence": {"type": "array", "items": {"type": "string"}},
+    "decision_log": {"type": "array", "items": {"type": "object"}}
+  },
+  "additionalProperties": true
+}
