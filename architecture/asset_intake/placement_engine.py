@@ -1,8 +1,8 @@
-"""Rank destinations for assets already universalized by the Engine.
+"""Place Universal Signature-native assets in Universal Engine Engineer.
 
-This module does not screen third-party packages for compatibility or security.
-Its input is a Universal Engine-native capability record produced by the
-universal-upgrade process. Native standards are intrinsic to that process.
+This module ranks architecture destinations. CLEAN, COMPATIBLE, SAFE are
+intrinsic construction requirements of the universalization/build pipeline,
+not post-import third-party screening gates.
 """
 from __future__ import annotations
 
@@ -14,6 +14,8 @@ WEIGHTS = {
     "role_alignment": 10,
     "resource_fit": 10,
 }
+
+UNIVERSAL_SIGNATURE = ("CLEAN", "COMPATIBLE", "SAFE")
 
 
 def _set(value: Any) -> Set[str]:
@@ -32,7 +34,7 @@ def _ratio(left: Set[str], right: Set[str]) -> float:
 
 def score_candidate(native_asset: Dict[str, Any],
                     candidate: Dict[str, Any]) -> Dict[str, Any]:
-    """Rank a native asset by functional ownership; do not re-audit its source."""
+    """Rank an already universalized asset by functional architecture ownership."""
     asset_caps = _set(native_asset.get("native_capabilities",
                        native_asset.get("capabilities")))
     target_caps = _set(candidate.get("capabilities"))
@@ -56,7 +58,7 @@ def score_candidate(native_asset: Dict[str, Any],
 
     blockers: List[str] = []
     if not native_asset.get("universalized", False):
-        blockers.append("asset has not completed the universal-upgrade process")
+        blockers.append("asset has not completed Universal Signature universalization")
     if not asset_caps:
         blockers.append("native capability declaration is missing")
 
@@ -65,8 +67,9 @@ def score_candidate(native_asset: Dict[str, Any],
         "score": score,
         "components": {key: round(value * 100, 2)
                        for key, value in parts.items()},
+        "build_standard": list(UNIVERSAL_SIGNATURE),
         "blockers": blockers,
-        "recommendation": "UPGRADE_REQUIRED" if blockers else (
+        "recommendation": "UNIVERSALIZATION_REQUIRED" if blockers else (
             "PLACE" if score >= 60 else "NEW_OWNER_OR_CANDIDATE"
         ),
     }
@@ -74,7 +77,6 @@ def score_candidate(native_asset: Dict[str, Any],
 
 def rank_placements(native_asset: Dict[str, Any],
                     registry: Iterable[Dict[str, Any]]) -> List[Dict[str, Any]]:
-    """Rank registry destinations for a universalized native asset."""
-    results = [score_candidate(native_asset, candidate)
-               for candidate in registry]
+    """Rank architecture destinations for a Universal Signature-native asset."""
+    results = [score_candidate(native_asset, candidate) for candidate in registry]
     return sorted(results, key=lambda row: row["score"], reverse=True)
