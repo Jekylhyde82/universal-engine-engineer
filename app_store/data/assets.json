@@ -1,1 +1,3933 @@
-[]
+[
+  {
+    "asset_id": "UEA-OMNISIGHT-VISUAL-EVIDENCE",
+    "name": "OMNISIGHT Visual Evidence",
+    "kind": "framework",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/universal-engine-engineer/tree/00ba1a63df96a6900eca4e0669363722749773d9/runtime/omnisight_evidence",
+      "version": "00ba1a63df96a6900eca4e0669363722749773d9",
+      "integrity_hash": "git-object:85fc33c15c1f4c2336c702bb09a3e7042aa4816d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Not verified",
+      "transformation_permitted": false
+    },
+    "capabilities": [
+      "Visual observation evidence and checkpoint handling. 23 component tests passed; Store approval and installation pending."
+    ],
+    "lifecycle_state": "CAPABILITY_EXTRACTED",
+    "universalized": false,
+    "store_visibility": "not_listed",
+    "evidence": [
+      "Draft PR #35, 23 component tests passed for pinned revision 00ba1a63df96a6900eca4e0669363722749773d9. Existing component not rebuilt in this batch. No approved Store placement target."
+    ]
+  },
+  {
+    "asset_id": "UEA-AFI-PRIME-FUSION-EVIDENCE",
+    "name": "AFI PRIME Fusion Evidence Ledger",
+    "kind": "tool",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/universal-engine-engineer/blob/00ba1a63df96a6900eca4e0669363722749773d9/src/universal_engine/fusion_evidence.py",
+      "version": "00ba1a63df96a6900eca4e0669363722749773d9",
+      "integrity_hash": "git-object:93c76d99d46b54da7deb6bad9694c614affbdcba",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Not verified",
+      "transformation_permitted": false
+    },
+    "capabilities": [
+      "Digest-only fusion evidence ledger. 10 component tests passed; Store approval and installation pending."
+    ],
+    "lifecycle_state": "CAPABILITY_EXTRACTED",
+    "universalized": false,
+    "store_visibility": "not_listed",
+    "evidence": [
+      "Draft PR #35, 10 component tests passed for pinned revision 00ba1a63df96a6900eca4e0669363722749773d9. Existing component not rebuilt in this batch. No approved Store placement target."
+    ]
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-DDDAE162F523B4BA",
+    "name": "0x JumpStart Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/0x/0x-jumpstart-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:37cc23d4b7610b3261de7f4c85bc318a0999c10241d478de8a73683e72a166cd",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-8E0BF06D7EEC91E5",
+    "name": "1Password for Open Source",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/1password/1password-for-open-source.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4cd4e9278dbca01c7d73b0b3ca62964f0160d08235377b25eface148ccdc9af5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D14DE9C0118AEA26",
+    "name": "Adaline API Credits Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/adaline/adaline-api-credits-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:6c362a46315be5e47eec1997b30858524de4d34769172d02f0ad9bf89550ad93",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-9D8A31EA7B57D10C",
+    "name": "Airbyte Y Combinator Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/airbyte/airbyte-y-combinator-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:e7581ec7d4a8ad6575e2aa4e5415431a01b9456ba32a8390d9419a8e76b05388",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-E36A862DC0B5EBB1",
+    "name": "Airtable for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/airtable/airtable-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:0f910f5a6515590fa304b7cfb6c45f3a9bd42b7b1805c36908804d2a08e1c722",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-963E5B344DCF1827",
+    "name": "Aiven Cluster Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/aiven/aiven-cluster-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:95c56e0dc3e3ea4da9421ddeb87506786364aa8d08278a53c3c20ba4157c3187",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-161EC81170C768BA",
+    "name": "Akamai $100 Free Trial & Business Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/akamai/free-trial-100.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:27aa22b20bacb9d7a99c30fabf20b25d1c5912d333f29caa014cf27ef661577b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D337AD58A8BC5D6C",
+    "name": "Akamai Cloud Rise Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/akamai/rise.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:a677b4ea177b265b5c4e56ebedcbe9aa0dce6c8cf02b2be49a77f2b1bb4a70e2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-7B555ECAC605033A",
+    "name": "Alchemy for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/alchemy/alchemy-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:0d97b136f819e581af0c2d9440b19b6aa7d47ea670a52a25c8e918f15a87e062",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6F1A6BAD73EC2F6B",
+    "name": "Algolia Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/algolia/algolia-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:37bcd4fdb6b0f2732572a065843ad4eaf329f41854aeb7940931b814ebcf6fc2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A52605B70AEE695A",
+    "name": "Alibaba Cloud Startup Catalyst Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/alibabacloud/alibaba-cloud-startup-catalyst-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:7a99aba6274123f0fad8bdb2219c029bf2538a0e020c3e22792c0f4c51363147",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-17AA8E9E7622A8FB",
+    "name": "Amplitude for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/amplitude/amplitude-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4b793c42c2aef2381c20d444614ae0cbda6ee7f738fa8e3b9e2621deb1ce61e5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A56E7DB973851CE0",
+    "name": "Ansys Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/ansys/ansys-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bf3e98b35c4e8848e15d263a63024a7995b2f08c7a1a86fbadf76ee9fefe25e3",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-47DA97E14ECB4D6F",
+    "name": "Apollo for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/apollo/apollo-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:e85be9ae153e3f2b1dfb3e74709ae0d11b01fc4835986c73d67a02baddec49ab",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A3CE42EAF81E4A72",
+    "name": "Appwrite Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/appwrite/appwrite-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:599206f8f3066bb21fd07e75fb360ab3ff7f5458af7f34ae77267af8db8c4f4b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-9E7B8F89657304F6",
+    "name": "Asana for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/asana/asana-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:274fe6f0ac71cccb56a12fafb5f0676450357042a246688a94c17694eebbdbca",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-168F4D7F3356697F",
+    "name": "AssemblyAI Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/assemblyai/assemblyai-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2200d06a4cddff86e2b4d5455b57f22c85f15a2e4bab7c0e0f0088355cad9d6d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-CD6795BF074BC72E",
+    "name": "Atlassian for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/atlassian/atlassian-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bb8a35f71dd4076826f2e4fdca0f67f071cb1996676920a388d14c516820e6de",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-1D185B4B48C1F798",
+    "name": "Attio Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/attio/attio-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:cc4e2ac804b3aab49af1d063d7eb287cb7450da6983657f38d69f224ceafd7c1",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-86FEADEEDE66262A",
+    "name": "Auth0 Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/auth0/auth0-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:69a1b47ee2fb99968cbac4072666102ff747c38fb0bf96454818493e337be05b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6606A3519FB40B65",
+    "name": "Autodesk Fusion for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/autodesk/autodesk-fusion-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:dad487cb9629edaa32919ad18a409b0ee42dc0bdb1d4b806727dcb2949a6b3bf",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-DDC2EB180306978C",
+    "name": "AWS Activate",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/aws/aws-activate.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d129aab18ea5322f05e4ae1c34a45b476a7782ac65031bf16be786f392c80e1e",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-DC6363B87A1BAF9D",
+    "name": "AWS Rapid Ramp Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/aws/aws-rapid-ramp-credits.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:becd1f9c88622320df3d8adc5213daf45c3b38c5e2d0e9259f7dd3f5834eacae",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D2D0FDC3F90F22DB",
+    "name": "Azure $200 Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/azure/azure-200.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:564d426ab6fd7bb37e24aedb084ebe45838d8fe4380c202d1abe5bc3ce76a581",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0AE116DFFA01622C",
+    "name": "Microsoft for Startups (Founders Hub)",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/azure/microsoft-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9d23513ce9ca8e397d44247140e9643600b60a9a23d75f686332b22a08dc885e",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-F61BEA734ABD1A20",
+    "name": "Beefree SDK Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/beefree/beefree-sdk-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:fb167e0ce9b4cae29781c7c4e7e4a3799578e73f5b5f6e0c5d7089c943f57398",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-343848389432F16A",
+    "name": "BlockPI Web3 Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/blockpi/blockpi-web3-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9a41d6b924560f4755f34386fb84a66aea93d0d3cfe7b32555e83c8e4a050b46",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-616AA0B0376695DB",
+    "name": "Brevo Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/brevo/brevo-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:92e7f1a1d9c1054b7ff2fdcbe0d4f1606ca1e74bb5257b961186626c98a7ce2b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0A2D27412787A2F9",
+    "name": "Browse AI Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/browseai/browse-ai-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d4b48da86f409f8ca8db08bfbd3e0ca8136847592ce96ef2501c17a94999f387",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-77731DB4F62767E6",
+    "name": "Browserless Free Tier",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/browserless/free-tier.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2307768e31a236a1d7f732e5f77cd280c9c5805036c25edd01e34995bdd75c49",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-09C54CF800B2BB3A",
+    "name": "Cacheflow Startup Accelerator Plan",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cacheflow/cacheflow-startup-accelerator-plan.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:7e56d42e788b83e5ff46f0657a673631e9c6a4e83f67460544c05aa58bcb0462",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-00AAE5A3B14F02AC",
+    "name": "Capture The Bug Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/capture-the-bug/capture-the-bug-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:a5f88dac51191791ea8c1afe0617e9b7c5f79c2b56c60275904dcb4695d42e27",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-F8671DF84B68C7D3",
+    "name": "Cerebras Free LLM Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cerebras/cerebras-free-llm-credits.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d25d18f772c58ccbb95e09d27296bfea92aa3aa3de1492998f1a2fa7adae3722",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-4E85F82BF68BDAF5",
+    "name": "Cerebras Startup Deal",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cerebras/startup-deal.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:417aa3871108f878fbb4fb9ec30bce4c3063245603b199082c2f4775b2727528",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-57C6A4C4A0A3F493",
+    "name": "Chargebee Startup Program: Billing Foundations that Unlock Recurring Growth",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/chargebee/chargebee-startup-program:-billing-foundations-that-unlock-recurring-growth.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d18642047fd71fff03dcc1220b0dc1d3469eb3fbb95593da9c32dd3175186786",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6A27BC102962FFB9",
+    "name": "CircleCI Open Source Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/circleci/circleci-open-source-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:7661b49e3f4443a7a82a029cb60912d3ffd917bbf286ad0e3d47493d011acb7f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-967348E5E7259238",
+    "name": "Civo Free Trial $250",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/civo/civo-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:41570d7f2f6923c1a52bd4048b97f71e754551a809700519056ff0b39faa92ab",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2E3A654C0DA5ECDF",
+    "name": "Clay Free Plan",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/clay/free-plan.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bd9f685f8f2aff695afc701f5c9ab7a0c27c13e89459c961a02ecef79047a7a5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0BF0DAFBE92C46E6",
+    "name": "ClickUp for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/clickup/clickup-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:204821d8258c6210b5074e02424c6e7870c53a9361cff4a28738fa99ee9a4732",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-530A0E2EA787CFD0",
+    "name": "Cloudflare for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cloudflare/cloudflare-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ba0767d6ea555169abfbe9d51b641c31b118dcd81401b87ebbb56ae24a17c3a4",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-1C9F88EE223FD6C5",
+    "name": "Cloudflare R2 Storage Free Tier",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cloudflare/cloudflare-r2-storage-free-tier.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d34d424548104caa4d1487d4661850251330cd5d30b8fa04d2d480b355238375",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-EA7AA33DE87B2544",
+    "name": "Sunrise Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cloudzy/sunrise-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:de66642ce80062548b3de6347c441e33793ce67e04ec6bb1865f4d8dd65e8f8d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A917EA20CC151D9C",
+    "name": "CockroachDB Cloud Free Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cockroachdb/cockroachdb-cloud-free-trial.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:8b534bcc7b8a48cb73df69fcd4039680707567fd3dbcf6f1957340fec07dbf96",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-CE247AC857D5DD2D",
+    "name": "Coda Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/coda/coda-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:6e74b9c8d923438746ee428e805fb28eedc830e60f254d8d29100b2196b631cd",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-938A6987958A2AB7",
+    "name": "Commented Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/commented/startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:046c2d4d1a1cefb9f8539d24f140e674f32ca2e84219012d4f945c7d4a36afb5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-5E4704376ABBC7B3",
+    "name": "ComplyCube Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/complycube/complycube-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:f477c98a42f24b94b9edfbe8a0f1d828192168ae78f3d5a3d9a7e04b1c589d39",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A6109A16F2A2F1C6",
+    "name": "Cursor Pro for Students",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/cursor/cursor-pro-for-students.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:6c216a0067a0e47ca72183d9a9e1bdf7423deb2a398a0fb928924839c89beb3d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3160B5E253E302B5",
+    "name": "Customer.io Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/customerio/customer.io-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:1fff01acaf09a7a27c7d559c069e15bab233d3e22f54d899de6781eda1550a0b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-301033A261A2217F",
+    "name": "Databento $125 Sign-Up Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/databento/databento-sign-up-credits.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:0902739f55c0142043cd56a49d2fc9a60dffcf5b050d1cc2753427250218d6fc",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0D31559E248D96BF",
+    "name": "Databricks for Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/databricks/databricks-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:3c1019d76e75832ed00b34374be2bbc86bdc634e6cae8d7252a0ce70bd2a5b42",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-C4C833B09C214062",
+    "name": "Datadog for Startups Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/datadog/datadog-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:7fd9d5ebf2ef7ba13de0eae1da247091476e7d08f72d3273533829c554d9407f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-90120AB1FAF8B3D7",
+    "name": "DataStax Astra DB: $300 Free Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/datastax/datastax-astra-db-free-trial.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:eb63a75c0444602e78c4c8f893979e88cfb6e945616ade85ba6786a028cfc45c",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0D27CF94A045DA4D",
+    "name": "Deepgram $200 Free Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/deepgram/deepgram-pricing-&-startup-credits.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:40f0ea2e3fb9366068b2e458dd435a8056aef5e738ffd58be8e167b0f5112e3a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D10DB8FED7E1732E",
+    "name": "Deepgram Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/deepgram/deepgram-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b21626dc70db5862ed3d284cec2089c729e1a1e9116b3d227b34b3fb48f6d30c",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-552E50B1963B0EE8",
+    "name": "DevRev for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/devrev/devrev-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:91ca51b006f73587d1bcc7a86e1cf26d6ba8923409ad35fd29bd751009aef8e2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-653E64B350209CCC",
+    "name": "DigitalOcean $200 Free Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/digitalocean/digitalocean-200.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ff5548f79dc4d56c0fd4e86aa72c2db0d357eb5dd027e07da9483797cfa4732c",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-E4751EDE37835742",
+    "name": "DigitalOcean Open Source Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/digitalocean/digitalocean-open-source-credits.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:038a36faa4f36bac04cdae483be898f0d69d4830ba5dfa2960dd36ccf8054e25",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-399917A6815D5387",
+    "name": "Hatch Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/digitalocean/hatch.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:8dc0a1ff342225e1f0e9327052ac7ad731a5d6aea9724fe0f8931275bec526f9",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-92E949CD6671F98E",
+    "name": "AI Student Pack",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/elevenlabs/ai-student-pack.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d6e5fe34df9ed2eb1d36304f1d078f98e3c40c1d5d220552a7895e0360c3993b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-707919D74BEDEC67",
+    "name": "ElevenLabs 3-Month Free Business-Tier",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/elevenlabs/elevenlabs-grants.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:89460230b0877a37e2e5742ddfbfc3c23846e6d96eae69c5a67dc47585ec6104",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-11D6E1DAFCD21E04",
+    "name": "Estuary Flow Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/estuary-flow/estuary-flow-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:63aaeccac1c61f571641f77fec6c58220563fc725c8569a8b4cd8736e02fb898",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-13B0BA706F10AFC4",
+    "name": "Fireworks Ignite Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/fireworks/fireworks-ignite-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b45d93c1de316d1edb238a503d6271b45ef67ce02f04e8eca8f56c5adf2f710f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2AB364ADE3CAE5BB",
+    "name": "Fivetran Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/fivetran/fivetran-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ad9000c7d3573f428e854d21e41ac089da18fcdb388ff35f9b99bc0d183e5dd5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-E57E5E3A3E6848D1",
+    "name": "Formaloo for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/formaloo/formaloo-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:5916a5cddf9224a441820519d24640206c4963d6d825eb1d0c1f905352a4cadf",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3399BB095DEC47AC",
+    "name": "Framer Startup Offer",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/framer/framer-startup-offer.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:75a632d92d06abc25b93b0cc69c8722aa2c3ee11271eb678d9e61d6074cdfbba",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-7405BF33EC84FFEC",
+    "name": "Freshworks FreshStack Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/freshworks/freshworks-freshstack-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4c6a8214e6a3866bbd776d0ceaba130e24c6f47e78516a17721def6683695fa0",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-25F989E2259DA129",
+    "name": "Front for Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/front/front-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:26c9738aad54eb9cfe333a4f96e12bc9bd731b4eef787c8d24a620efd228eaaa",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-B7C2C125C71FEE01",
+    "name": "GanttPRO Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/ganttpro/ganttpro-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2c86d16654f8703d069d4f50e5e7c248a81e41c8db83b06ff75c08074c3e5209",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-B48966BD944908B7",
+    "name": "Google for Startups Cloud Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gcp/0-google-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:face7008f49b7cf7fe74c844814af40e086c40605f0b75024c89e7a690dc8bdb",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-813799668942744B",
+    "name": "Google Cloud $300 Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gcp/gcp-300.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:77ee26378c58521dc8533538b88a68927890a1879d10b9d3cc1242171bd6059d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2BC10E2AED7645FF",
+    "name": "Google AI Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gcp/google-ai-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b702f21fee57a690e159d92c4050ae2f67439cb81d4fcac6c382e57ded35578a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2FA8AACAAE0CADF6",
+    "name": "Google Cloud Gen AI $1000 Fast-Start Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gcp/google-cloud-gen-ai-fast-start-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:928cb1ec833620e98269bd894014573fd0bde3e6b7091b84531fbaab6f29a582",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-9D2AAD27420A940D",
+    "name": "Google Cloud Web3 Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gcp/google-web3-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:a00c0c7b0df39ae145aafbbef4b791f34201d4015df9587577efd668b206753f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-E27C55793FD6B232",
+    "name": "GitHub for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/github/github-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:852d83628df389cf2673e5fd928fdd9046662102d76b9bbc24aa564140c1a356",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-777EFC720769942A",
+    "name": "GitLab for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gitlab/gitlab-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ee4cacc532feaf63dab4adfa38fe5017a90771bcf1ec6463f328da6b67d6f13f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-24DD30EAC4303EAF",
+    "name": "Google Workspace Promo Code",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/googally/google-workspace-promo-code.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:80c9b08dac4fc54d79495d7114c5f1cbb0a392df1aed0a530b62bd521bd0644a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-8419E3F15AD7D04E",
+    "name": "Google Ads New Advertiser Promotion",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/googleads/google-ads-new-advertiser-promotion.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:06bcbbf6e413e72dd28a316f126311605b15ec2ce755fe7ef3da07455718556a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-EC82E6C201A691FD",
+    "name": "Grafana Labs Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/grafana/grafana-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:5314e680c7328a5b3e48c5a2c04a5a2f17ee3fcd0d669459409a229b8bc1d3b2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-FEEAC368460E3A9C",
+    "name": "GrowSurf for Startups Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/growsurf/growsurf-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:3c7345efdfe04de0e25d1b2b69c352edb0517ed1d211baa3b36ae905e7948c7d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-E39B8077E538EE06",
+    "name": "Gumlet Startup Credits Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/gumlet/gumlet-startup-credits-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:35ab79bc6f1b818ae1535dd4b18737b757662b6b55635bc46a9f34ad3c1637df",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-574805056677EA45",
+    "name": "Help Scout for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/helpscout/help-scout-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4ffe470295d11b45c7512c7d39d2ccfd2e5b2f1b68619f65c395e5bcb9e1d2ff",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-83CAEDD26F1A8CA4",
+    "name": "Heroku Open Source Software Credit Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/heroku/heroku-open-source-software-credit-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c9c2398eaf035dc21036c4c06390cca0dfd54f80da88df9b95a25a1673ba90dc",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-908B6204E0D85AA7",
+    "name": "HeyGen for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/heygen/heygen-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:37a7fdc07bc00dde1386b4c4d4c2de11af93ad19944fae7a554b0db91dd37fef",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A5B9068A96D694C3",
+    "name": "Hootsuite Nonprofit Discount (HootGiving Program)",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/hootsuite/hootsuite-nonprofit-discount-(hootgiving-program).yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:3f182295f6708ee8308922680db74596f01ac6ce66600ff301db62fbc2c3a5d3",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-8EFE5EF2DC5C8222",
+    "name": "Huawei Cloud Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/huawei/huawei-cloud-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:7a8bb00a4ee5d1aa4fe2a210c5284ee673969f7c479fb8f47a091f19bb37d950",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-C30AD2AEFBBDF178",
+    "name": "HubSpot for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/hubspot/hubspot-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c44be0c124d268cb0c5aa748ff7ad61ad93c54b665d06d7aac610df7704e4b36",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-EFA9F313CA3045D0",
+    "name": "IBM for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/ibm/ibm-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:12693c9744217129e01b1682d92ac41360c935b9cb59f729f0b5e90964093596",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D491CB3843E10BD2",
+    "name": "InfluxDB $250 Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/influxdata/influxdb-cloud-serverless-offer.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2322673d9e314c531efd8805738538a135e23dc8b3e24b1d652793c26267af02",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-4741690FFDB58DA4",
+    "name": "Instabug Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/instabug/startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d57e003c7db98ae1f9201225ee3fb7e0b91143b5a085dcb06091f76cbf0026ac",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-414FC57393D78AEF",
+    "name": "Intercom Early Stage Program for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/intercom/intercom-early-stage-program-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:890f6051878ca0d6d81d34074f9058811f56880b7e7ba627bd7012c225ab26c0",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-F208919A2AC2E188",
+    "name": "IonQ Research Credits Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/ionq/ionq-research-credits-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:7e318f655ab26bb2623937410c37aaaec3229aa5df6f7af09bce30577947f9b1",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D8C85FEFA1BF7C2B",
+    "name": "JetBrains Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/jetbrains/jetbrains-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:f3168822cb4e5e7ac24863e100b59346635700175bc9a2fd7fb7f5d96e74b4a3",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-04F11399BC4CBBD2",
+    "name": "Jotform Nonprofit & Education Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/jotform/nonprofit-education-discount.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:22e73565c2be248cf7bca1acac279378e0531345d6bf5666208ab7d6b3983fce",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-AAF9FA0E312022D8",
+    "name": "Koyeb Startup Program: Accelerate with Credits for High-Performance Infrastructure",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/koyeb/koyeb-startup-program:-accelerate-with-credits-for-high-performance-infrastructure.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:f7aceee92fba84bb851fd226ce76455f2225da0df3c2185567527a2f44be60b6",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-FE1B1A456A540020",
+    "name": "Lamini On-Demand",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/lamini/lamini-on-demand.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:8f3f02f1a04f07c1b6267c0af8a77b9b7c287641899af17ac4d15353cca02261",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0DF8230B995D9225",
+    "name": "Linear Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/linear/linear-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b67b65c8458b3f77c2042a753c0ede0d9d27fec9259163b08e64fd637d70a1a7",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-EFFC0BD93C5F510F",
+    "name": "LinkedIn Premium Subscription Offer for Microsoft for Startups Founders Hub Members",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/linkedin/linkedin-premium-subscription-offer-for-microsoft-for-startups-founders-hub-members.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:cb908b39b35819011c46c960f7ef22fedef0651dbf485c2f3d1cb5e5244c8304",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D2DD13FFDCA41436",
+    "name": "LiveAgent Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/liveagent/liveagent-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d63fb6e7b06ae457f7185d3a558a5aa9de2324abe8da5a8b06be468b6f71f7c8",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3B6ED0C0218F3FF8",
+    "name": "LlamaCloud Free Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/llamaindex/llamacloud-free-credits.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:95381d02cdf9649a4c39f9611ddbf7b9fd878edff8db2cca5254495af7e896c9",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-7BFC8CE6A6803D62",
+    "name": "Mailchimp Free Plan",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mailchimp/free-plan.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2d92578b69551d46f2699dccdcb6834543768ea4133fda0e6ad58c756f5c3e30",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-57D0AC542C341BFC",
+    "name": "Make Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/make/make-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:f1432dc29220a653ecd142326551edb2906ab957c2e9c2a4f99e95e43049c1a4",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A9074975D436DA95",
+    "name": "MATLAB and Simulink for Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mathworks/matlab-and-simulink-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:821b660d57b01ee12c62fa4a5c41de781e07b16964ec6a68430dbd067ca5f994",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3B4C709CE65FB838",
+    "name": "Mem0 Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mem0/mem0-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d93c0087ef2b9d658aede3f5683c5db882e09f08a87779459f68af2618450098",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6935740D0E99B3E0",
+    "name": "Memberstack Discount Programs – Memberstack 2.0",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/memberstack/memberstack-discount-programs---memberstack-2.0.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bf0b769bf800d3dc7ade44a66412f94289d52832578f12eb1c53eb74c4e7ba96",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-766777A6E008563A",
+    "name": "Mergify Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mergify/mergify-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2c36ab10dea9a5e907bfdabc2669152ed6df595db0f76e0fbcc43fa513627ca7",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-EEE934D6BD483E59",
+    "name": "Meteor Cloud Galaxy Professional Plan",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/meteor-cloud/galaxy-professional-plan.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:815de77e90ecd82c8857b7e77e6978e07e7f5d0ad32972a25091c94ee8ef131a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-060C561DDFC8CE4D",
+    "name": "Miro Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/miro/miro-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:24796b5cd0b6a27b48b12d7b33bd675ed391a4e2d4ba7f18635bd65f2f1564b3",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6B8EBF394E408C58",
+    "name": "Mistral AI Ambassador Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mistral/mistral-ai-ambassador-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c57cd1dc38895b6200636bd90f4132905808c34c51718bb1849e7b97417df6ef",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6213795B8B3A2610",
+    "name": "Mixpanel Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mixpanel/mixpanel-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:45657683b990f13a6469e012db2da3843db32150993ba551ca1d20754ddfe9f0",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-230CB5180EA53915",
+    "name": "MongoDB for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mongodb/mongodb-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:8c53f0e80966a6bea5d44883287544fab9336110e21ab05b9848dc29c0217db5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-934227DE1DA1698A",
+    "name": "MotherDuck Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/motherduck/motherduck-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:5e60c070a0e53bf8c0ae457468244bfcad1a159721c32212c255f42662f0318e",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-7F03CC7FD591CEEE",
+    "name": "Murf Startup Incubator Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/murf/murf-startup-incubator-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:cef6cc89141b1de8397ae4a50726a7d2d4ec80633611d277a91e87f21fd4430c",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-99C198CF3AB750C1",
+    "name": "Mux for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/mux/mux-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b5ab58879ce285d8ecd0209442f75c2eea40a6283fad784ce9eccee13c8e87ec",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-E9D73542FAE65B7E",
+    "name": "n8n Startup Plan",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/n8n/n8n-startup-plan.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9df0343e424e5dd643fc38c11cdd3bd070a86a05a691813a2c1254798573a8a5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-56ED1AA3DC83CD64",
+    "name": "Namecheap Education Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/namecheap/namecheap-education-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:1381f37fe18ff910f442922eded17b430884fd40f0a9fcded5b8e51516821d10",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2971CD41D4D9685E",
+    "name": "Navan First Active Admin (Hotels) Promotion",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/navan/navan-first-active-admin-(hotels)-promotion.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c57a0332c8a2ef596c1e52385f7987bc58304e50c21146bf7eb1607a8b8ff2b3",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-5838220F85C5E9C7",
+    "name": "Nebius for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/nebius/nebius-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:95d4b437f340134f89d49d2b5c6934475dfc47ff92463d6da27b15931dd82b92",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-BFD352499905BFE4",
+    "name": "Neo4j AuraDB Free Plan",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/neo4j/auradb-free-plan.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b9e9408140bcead306f23964afb55aedc533bdae6e9268883f8bc9910543c0be",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-EBDC63008D29FDAD",
+    "name": "Neo4j Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/neo4j/neo4j-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:a0ce4a4a455317f3ac8f147c29c15fa061a4db611a73af6cbbe337ddd8e181de",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A8A1AE4B55A986FB",
+    "name": "Neon $100 Credits",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/neon/neon-credits-100.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:1fe01f2c3502afac92150b84dfc5501f0598fd4469b550938b872747bd83747e",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2C11350840956F9E",
+    "name": "Neon YC Startup Deal",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/neon/neon-yc-startup-deal.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:3798f21a5ef15f72c600ad2104514f956a713936091c7035a8cbf8506ad3e49b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-1985C37A7B4542FD",
+    "name": "Netcore Cloud B2C Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/netcore/netcore-cloud-b2c-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d3dbbcaeea75069f449745d2a06ee9f394b947a148876135340d3d123c6c8152",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A555B011DA324AE7",
+    "name": "NetMind Elevate Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/netmind/netmind-elevate-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:04526bc7182536374c74ef678d4d6139f017e7cc29fc6385cd34f23822eaa898",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-13078CC3B0DCD154",
+    "name": "Notion for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/notion/notion-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:826d7b870456e609d45f644e2db1483e1b6f05a071eab8ec806777f147a6f224",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-5B4976DE85B3A009",
+    "name": "Codex Open Source Fund",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/openai/codex-open-source-fund.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:11cbbd378f9e94bfb5d2a996cc9b44eaf4d2084b1e93412367f1b7bd480dc1d5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-79A095FF24203C78",
+    "name": "OpenAI Data Sharing and Complimentary Tokens Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/openai/openai-data-sharing-and-complimentary-tokens-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c0adb04877ba8a7f20165c659fae13cbe902cf068d5146369312c512d1212de4",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-AACF1442AD79050C",
+    "name": "Oracle Cloud Free Tier",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/oracle/oracle-cloud-free-tier.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:e9a8d5ec4a8dc651043465f3ea62931be90668843d771af5d5bfbf35544c038b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D8927B904FCC4848",
+    "name": "Open Telekom Cloud TechBoost Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/otc/telekom-techboost-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:79f8287c0df3257a0e94ccbf34f1b1ed6fef6ee33907ac77550cf868e0d899a8",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-B00DFECB0BCCC4C2",
+    "name": "OVHcloud Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/ovh/ovhcloud-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9f844cc18b6e798e62acb5b1f60ac8d3509b782a3ae50f7fd107573a636552f8",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-38EC61CABF28A18F",
+    "name": "Pangea Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/pangea/pangea-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:04edee5ebe3a7203d08735ce123ecc025a7de8bcec22c30478da32f1563f52a1",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-24C2E880EA08B318",
+    "name": "Perplexity for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/perplexity/perplexity-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:dde878b45cbd42c4fa3918f55576acb75191d5435fe4954e9d75f7b9c62566f2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-1492851E8AF0C19B",
+    "name": "Phospho Startup Program: Get $2000 AI Builder Credits for Free (Find PMF with Your AI SaaS Faster)",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/phospho/phospho-startup-program:-get-$2000-ai-builder-credits-for-free-(find-pmf-with-your-ai-saas-faster).yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:fe5c31ed75d99f9b316281630ff4979164e33a7552f1e805a8425f3fd6deeb91",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-21E08E8546254FB2",
+    "name": "Pilot for Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/pilot/pilot-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:a00def1aa147e500953cc969ae8ec42d3417bd3badd9c9fae4178d4f80c1c13a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-45C4410C1C95D751",
+    "name": "Pinecone for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/pinecone/pinecone-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c02d77894298ef17cb5360650a0cf3287bf4023994391b53bb7e9562828b1eb9",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-FD61FF65C0E164ED",
+    "name": "PlayAI Education & Nonprofit Discount",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/playai/playai-education-&-nonprofit-discount.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4a0f2f08784b30675aec8324d93e1b75f469aadf85e1f44ed35a0945cdb9ddbc",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-87E0F455D54BDB55",
+    "name": "PostHog for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/posthog/posthog-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:198bc6bd4e047b1e7e7d03b6b4924349a8b57c5fcabe80f73ca03a33228e2bef",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-B11399D86EA794B1",
+    "name": "Postmark Bootstrapper Offer",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/postmark/postmark-bootstrapper-offer.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9401eb651257108cfac2a0914b8c9e7ae0fb51d5c96a9c6acc8f42d4fc44e799",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-892DDCE646316CCA",
+    "name": "Pulumi for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/pulumi/pulumi-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:202e0d6dcf12364d359148b8f2bee98bcf0da5f0045624272d2c8c2cc3c1e6a1",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-844362BC84C1BD01",
+    "name": "Qdrant for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/qdrant/qdrant-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:649d909a0a769001f9226aa5738f331af04b5265bc4f28163896bc2d8c913efd",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-FDCF223627C53644",
+    "name": "QuickNode Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/quicknode/quicknode-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b6a7262f271a7ad36a90e0f5b49edce0c18ae71de87e1666fe5ed82951ac33bc",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-90C8BDBB15F992EA",
+    "name": "Reclaim Startup Discount Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/reclaim/reclaim-startup-discount-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:083d09fea2a2df89d885626daed4edcb6b4a0915d5c9f123a64c74bfaef06d3c",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D75866101D7EDC01",
+    "name": "$500 Reddit Ads Credit for New Advertisers",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/reddit/$500-reddit-ads-credit-for-new-advertisers.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:f50d01683135ef69c1b8121e7fb017af27b45896f3f1326bac68819b29e093e5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6ED81C0CCBE11862",
+    "name": "Redis Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/redis/redis-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ec5e70f1104722e960ca7c5be73d9244e7650a0a10cdedc5f950777a99bc48c6",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-110052C4CE126E2C",
+    "name": "Remote For Startups Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/remote/remote-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4aaf0e92abd6551a9cc06dfaf6d107ea73594eb32619323e664b7423a994e376",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-BE6675928A9F6B6F",
+    "name": "RemotePass Startup Discount Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/remotepass/remotepass-startup-discount-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:25aace4ba50cc1385182baf952c542a573e2b5103a072f1db1d2afe3af62d762",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-14BC05369198DB59",
+    "name": "RemotePass Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/remotepass/remotepass-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9cf4e4770e951090f71cf43fd0fd95048ad72bf5d73177863976ca76a22b8ac2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D4E7B6D6F64C0062",
+    "name": "Retool for Startups",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/retool/retool-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bf3e8e807a157edefd38d91d8fc75f7dad7ed2e2eacc0c57c946171089755fa2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-481194C639678675",
+    "name": "Rime API Credits Program for YC Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/rime/rime-api-credits-program-for-yc-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d8da66f297963d32dcdea5f74fda5863f15c6fa8296b39d700919f42ac33d408",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-B3850CFE87170230",
+    "name": "ScaleGrid Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/scalegrid/scalegrid-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bbbfcf5a3743309536988820612cfefab63d895edfd9699f5a0353efacc4cf71",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-AAE222FAFAF9AB87",
+    "name": "Scaleway Startup Program for NVIDIA Inception Members",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/scaleway/scaleway-startup-program-for-nvidia-inception-members.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:0f00772d463de60ceb1689d346d01cd79f6e1f3a28542466e6d9eac8e985b44d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-7A6A9714CB3508F2",
+    "name": "Scaleway Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/scaleway/scaleway-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d9f347c6b3e850593870d71233633e0e5791eeb9b533322c4897faf2e04d4378",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-12B137834FFF07F7",
+    "name": "Scalingo Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/scalingo/scalingo-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:05431ebf52d0496c2e71ff22b1e32d7e0c614e22dfa2470a1c779aea9d8ec39a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2F530D39AFAFCC72",
+    "name": "ScraperAPI Free Plan and Trial",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/scraperapi/scraperapi-free-plan-and-trial.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ac0ed1991992f3ebde0b4a1c6c899a944a1a8c27abc4814738e474d2518f81fa",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0D9A038DC8FF7CFB",
+    "name": "Twilio Segment Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/segment/twilio-segment-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d00b66739d899cd54b19499dc091cb596ac127f8bbf0e8e0b5208a6f65154410",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-8314780DEDB6A7C0",
+    "name": "Sentry Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/sentry/sentry-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:bebe6d56b7d9cae43491dae1652908f61cff952d40063939de4b02322f975a3b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-FF6EE3CFF7FD2889",
+    "name": "Shopify 3 Month Trial",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/shopify/shopify-free-trial-&-pricing-options.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:be081160ad843a0f53eea8ca183c1f30277861270562c525523e91792ce3052f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-F5CFFBBCA761752E",
+    "name": "Shotstack Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/shotstack/shotstack-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:d7edf10e576030c39a47159f3e1afb12578de39cfe4dd2b660645a78b20a645a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D17EE69AD4026D6E",
+    "name": "Signzy for Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/signzy/signzy-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:be4830f120715de6aa803e465d68b460fdc5f4c613e380258476f29556d5e0c6",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-C1425B85CB1402D5",
+    "name": "Slab Nonprofit & Education Discount Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/slab/slab-nonprofit-&-education-discount-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:f7b606b7bfeb10fbff7fced91306e4df8e01efa9634eedcb37ec8e2af10ab2cc",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-A703EEDE5981544E",
+    "name": "Snapchat Advertising Credit Offer",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/snapchat/snapchat-advertising-credit-offer.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:630b7c46266172c63a762651e49a333b0a28ed6da2802d3dc45548a568b1a2aa",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-02F5264815321D95",
+    "name": "Free Google Workspace Business Starter Offer",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/squarespace/free-google-workspace-business-starter-offer.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:e174850c8b6b880c96b5c1395bcc58d0a84cbf8624b6fa44dc8c0de7f92abda1",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-F8D4553AFE8FABF8",
+    "name": "Statsig Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/statsig/statsig-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b585b0c553cb7dfa57e560bcf54c93dde05d518dee5890e1fb35001f0dcffb40",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-58DF54058E33DB36",
+    "name": "Stripe Atlas Founder Perks",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/stripe-atlas/stripe-atlas-founder-perks.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:76fc5b4a5a9eff1a2dfb60ad849e585391f5df126d853e3c607585b0612b4318",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-9074652181000313",
+    "name": "Stytch Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/stytch/stytch-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:fdcc0d6338a810130845454c937eb81070352d15658ce147b3a82a7712938fe5",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3E0CE3DBB9BF80AD",
+    "name": "Synadia Free Trial",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/synadia/synadia-evaluation-agreement.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9daa829859ad046d4432b42e3aa51f627dbccdec77c27c1dcaa11ac19d6941ff",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3E576C46A67A557B",
+    "name": "Temporal Cloud for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/temporal/temporal-cloud-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:e1d21b813ef77a65846812ea6c0d50fc435bfc8e49fc7d902087c27c98639e8d",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-ECB1EF1C06834B4D",
+    "name": "Tencent Cloud Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/tencent/tencent-cloud-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:6b96c0e1777440f325c87a159e7be2b9b698ad9791b925381ea460598fa13fa0",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-3DCF917B7F91778C",
+    "name": "thirdweb Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/thirdweb/thirdweb-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:0a1b9d6f4f26661607c4f6189af8661ab6435db7044a0caa4f72ab049522f900",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6BDA6B17E0591400",
+    "name": "TiDB Cloud Serverless Credits for Open-Source Heroes",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/tidb/tidb-cloud-serverless-credits-for-open-source-heroes.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:53b3cd6381b74a183fd183cb91d4d4a2f546fa2e9dadb1dadc009084fcadf47f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-207226D645DE10D2",
+    "name": "TikTok Ads Manager Welcome Gift",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/tiktok/tiktok-ads-manager-welcome-gift.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:0d8342152b771474d9e820e8b8a76509aa78f56cff90c2c63c30aed04683cd7a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-61F2B958B731B34F",
+    "name": "Twentysix Cloud Acceleratooor Web3 Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/twentysix/twentysix-cloud-acceleratooor-web3-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:30dc986bb8ede152d3f53cfdb22f672272ca6a5be9d63dd7007f1dfce96aee91",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-581B9D2BF7310DE8",
+    "name": "Typeform Startup Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/typeform/typeform-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:100ee822d72034a0a269435629bc96a3c48fd243ccfbaf568d15976e100f8e01",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-6023FB52BA487459",
+    "name": "Unity Multiplay Game Server Hosting Sign-up Credit",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/unity/unity-multiplay-game-server-hosting-sign-up-credit.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:fb631acd69b8c0b7847c06c8fdacb2d6b251e17a7f8a35b547820c3f2d28bdd8",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-2DFB77437DF123F1",
+    "name": "Vanta for Startups",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/vanta/vanta-for-startups.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4051ad9589323c6f3a4c4c8cd9e2f4554087b8613070eb9ac6baf5248b6ea46a",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-0B560E18B0A7987D",
+    "name": "Veridion Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/veridion/veridion-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b73a1d07de80a02dc376577a5963b66da78769088fc0fd12ae258a9d1cdf08bc",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-34767F6A84EB3A7A",
+    "name": "VIP Digital Startup Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/vultr/vip-digital-startup-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:26de34877cfd1c68c6dcfe4c589970127d4579f65cd15ee4b1030b9fd8d98af8",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-B8CE53AC8DFA754E",
+    "name": "Vultr $250 Free Credit Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/vultr/vultr-250-free-credit-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:413416b543925a53f0c402af591d7cac7c1d33fce52ad64ea7ce905cf563f6a2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-72AE54A1344DF90F",
+    "name": "Webflow for Startups Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/webflow/webflow-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:ea529ad3c55ddec762965a355f39503da65e1710133c57c827f45ea2b5e8e76e",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-7FA5E48DF0570A25",
+    "name": "Wope Early Stage Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/wope/early-stage-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:9289a8c0527e6a430fe7acf9a4f0de0a0a83d63869a9677b1c8b5b583fde0b3f",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-BB87A886B4DAFA68",
+    "name": "xAI Data Sharing Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/xai/data-sharing-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:4b185ec405dcf3ed497a05ec61a206eb1584af6e849ba15b93d09a8478264662",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-D42177B7DFD7CDFF",
+    "name": "You.com Pro Plan Discount Offer via You.com Partnership",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/you/tldr-pro-plan-discount-offer-via-you.com-partnership.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:79ae2a147ab7daa86058d139ae4411259fe6a120f7847ee8d0984dd9fe27c9e9",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-CA6BBE53C59D7DBC",
+    "name": "Zapier 14-Day Free Pro Trial",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/zapier/zapier-14-day-free-pro-trial.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:c195f9b6dbbcee1f32aa143b1d19e18eca784a9ae91a640236037a051afe7d76",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-4DE42DE2BB4E6743",
+    "name": "Zendesk for Startups Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/zendesk/zendesk-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:74fa631e54ac919a289d4ed50dc827796870ad0b0cb9b593b6cd1a009fe21642",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-518813FE73D30361",
+    "name": "Zenduty Early Stage Program",
+    "kind": "service",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/zenduty/zenduty-early-stage-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:2a9fd2dce29bebf3c0bed1380a24f62803e7dd7ba7089bd0a3997a5a6f8639e2",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  },
+  {
+    "asset_id": "UEA-CLOUDCREDITS-9A62157793BF3D3F",
+    "name": "Zoho for Startups Program",
+    "kind": "credit",
+    "source": {
+      "uri": "https://github.com/Jekylhyde82/7282ALLSPARXPRIME/blob/15b7bfcb712cfa9c8b724ca29095d4d98a850c3b/src/content/programs/zoho/zoho-for-startups-program.yaml",
+      "version": "15b7bfcb712cfa9c8b724ca29095d4d98a850c3b",
+      "integrity_hash": "sha256:b5c43dffd17db4d1413eca738cd53c3da1d1857fe43b95b67e3bc3630ab5772b",
+      "retrieved_at": "2026-12-04T10:18:22+00:00",
+      "free_use_status": "unknown",
+      "licence": "Source repository MIT; provider terms separate",
+      "transformation_permitted": false,
+      "attribution_required": true
+    },
+    "capabilities": [
+      "CloudCredits.io source reference. Availability, cost and eligibility not checked with the provider."
+    ],
+    "lifecycle_state": "REFERENCE_ONLY",
+    "universalized": false,
+    "store_visibility": "not_listed"
+  }
+]

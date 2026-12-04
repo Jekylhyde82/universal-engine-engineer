@@ -14,7 +14,7 @@
 <script>
 const $=s=>document.querySelector(s);let assets=[],section="catalog",kind="all";
 const esc=s=>String(s??"").replace(/[&<>"']/g,c=>({"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;","'":"&#39;"}[c]));
-function labelStatus(a){return a.universalized&&a.lifecycle_state==="AVAILABLE_IN_APP_STORE"?"Native build":a.lifecycle_state==="SOURCE_ELIGIBILITY_CONFIRMED"?"Rights confirmed · build pending":"Candidate · not installed"}
+function labelStatus(a){if(a.lifecycle_state==="REFERENCE_ONLY")return "Source reference · offer unverified";if(a.lifecycle_state==="CAPABILITY_EXTRACTED")return "Engine prototype · not installed";return a.universalized&&a.lifecycle_state==="AVAILABLE_IN_APP_STORE"?"Native build":a.lifecycle_state==="SOURCE_ELIGIBILITY_CONFIRMED"?"Rights confirmed · build pending":"Candidate · not installed"}
 async function load(){try{let r=await fetch("/api/catalog");if(!r.ok)throw Error("Catalogue request failed");let d=await r.json();assets=d.assets||[];render()}catch(e){$("#catalog").innerHTML='<div class="empty">Cannot reach the App Store service. Start app_store/server.py and refresh.</div>';$("#count").textContent="Offline"}}
 function render(){let q=$("#search").value.toLowerCase(),f=$("#freeFilter").value,k=$("#kindFilter").value;
 let rows=assets.filter(a=>(section==="native"?a.universalized&&a.lifecycle_state==="AVAILABLE_IN_APP_STORE":section==="candidates"?!a.universalized:true)&&(kind==="all"||a.kind===kind)&&(k==="all"||a.kind===k)&&(f==="all"||a.source?.free_use_status===f)&&[a.name,a.kind,...(a.capabilities||[])].join(" ").toLowerCase().includes(q));
