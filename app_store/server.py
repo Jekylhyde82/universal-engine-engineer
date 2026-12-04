@@ -4,6 +4,7 @@ import json, os, re, uuid
 from datetime import datetime, timezone
 from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 from pathlib import Path
+from threading import Lock
 from urllib.request import Request, urlopen
 from urllib.error import URLError, HTTPError
 
@@ -12,13 +13,14 @@ WEB = ROOT / "web"
 DATA = ROOT / "data"
 DATA.mkdir(exist_ok=True)
 CATALOG = DATA / "assets.json"
+CATALOG_LOCK = Lock()
 MAX_BODY = 256_000
 KINDS = {"application","model","agent","tool","api","framework","dataset","workflow","document","service","credit","hardware","other"}
 FREE = {"verified_free","free_tier","restricted","unknown"}
 
 def read_catalog():
     if not CATALOG.exists():
-        CATALOG.write_text("[]", encoding="utf-8")
+        return []
     return json.loads(CATALOG.read_text(encoding="utf-8"))
 
 def write_catalog(rows):
@@ -39,7 +41,10 @@ class Handler(BaseHTTPRequestHandler):
     def body(self):
         n = int(self.headers.get("Content-Length","0"))
         if n < 1 or n > MAX_BODY: raise ValueError("Request body missing or too large.")
-        return json.loads(self.rfile.read(n))
+        data = json.loads(self.rfile.read(n))
+        if not isinstance(data, dict):
+            raise ValueError("Expected a JSON object.")
+        return data
     def do_GET(self):
         if self.path == "/api/health":
             return self.send_json(200, {"ok":True,"service":"Universal App Store","chat_configured":bool(os.getenv("UNIVERSAL_ENGINE_CHAT_URL"))})
@@ -73,8 +78,10 @@ class Handler(BaseHTTPRequestHandler):
         if not re.match(r"^https?://",uri) or len(uri)>2048: return self.send_json(400,{"error":"A valid http/https source URL is required."})
         if kind not in KINDS or free not in FREE: return self.send_json(400,{"error":"Invalid asset type or free-use status."})
         if not capability or len(capability)>2000: return self.send_json(400,{"error":"Describe the capability to extract (maximum 2,000 characters)."})
-        permitted=bool(data.get("transformation_permitted",False))
-        attribution=bool(data.get("attribution_required",False))
+        permitted = data.get("transformation_permitted", False)
+        attribution = data.get("attribution_required", False)
+        if not isinstance(permitted, bool) or not isinstance(attribution, bool):
+            return self.send_json(400, {"error": "Rights declarations must be true or false."})
         rights_confirmed=free=="verified_free" and permitted
         now=datetime.now(timezone.utc).isoformat()
         row={
@@ -83,11 +90,14 @@ class Handler(BaseHTTPRequestHandler):
           "capabilities":[capability],"native_capabilities":[],"native_interfaces":[],"native_dependencies":[],
           "universalized":False,"transformation":{"method":"not_available","source_to_native_mapping":[],"evidence":[]},
           "lifecycle_state":"SOURCE_ELIGIBILITY_CONFIRMED" if rights_confirmed else "DISCOVERED",
-          "designated_location":None,"evidence":["Submitted through Universal App Store intake; source not automatically downloaded or executed."],
+          "evidence":["Submitted through Universal App Store intake; source not automatically downloaded or executed."],
           "decision_log":[{"at":now,"event":"INTAKE_CREATED","rights_confirmed":rights_confirmed}],
           "store_visibility":"not_listed"
         }
-        rows=read_catalog(); rows.append(row); write_catalog(rows)
+        with CATALOG_LOCK:
+            rows = read_catalog()
+            rows.append(row)
+            write_catalog(rows)
         return self.send_json(201,{"asset":row,"message":"Intake recorded. This is a candidate, not yet a native build or install."})
     def chat(self,data):
         endpoint=os.getenv("UNIVERSAL_ENGINE_CHAT_URL","").strip()

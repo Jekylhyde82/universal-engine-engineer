@@ -23,7 +23,7 @@ Open http://127.0.0.1:8765. No third-party Python packages are required. The ser
 
 ## Assistant connection
 
-Set `UNIVERSAL_ENGINE_CHAT_URL` to an authorised same-trust-domain Universal Engine chat endpoint that accepts JSON `{"message":"...","source":"universal-app-store"}` and returns JSON containing `reply` (or `message`). Without it, the talk panel explicitly reports that the assistant connection is not configured. No model or assistant is simulated.
+Set `UNIVERSAL_ENGINE_CHAT_URL` to an authorised same-trust-domain Universal Engine chat endpoint that accepts JSON `{"message":"...","source":"universal-app-store"}` and returns JSON containing `reply` (or `message`). Without it, the talk panel explicitly reports that the assistant connection is not configured. The talk panel also offers a link to open ChatGPT in a separate tab. Messages typed in the store are never forwarded by that link.
 
 ## Universal Signature build contract
 
@@ -34,5 +34,5 @@ The present intake service records candidates and their rights evidence. Automat
 ## Tests
 
 ```bash
-python -m unittest app_store.tests.test_server -v
+python -m unittest -v app_store.tests.test_server asset_intake.tests.test_placement_engine
 ```
